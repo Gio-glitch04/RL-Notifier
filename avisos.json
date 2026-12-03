@@ -1,6 +1,7 @@
 {"columnas":["alerta_id", "articulo_id", "aparicion", "enviado"],
 "filas":[
 [106,"rl:spokeshow||400","2026-11-02T20:44:23Z","2026-11-02T20:44:25Z"],
+[111,"rl:torque tx: inverted|titanium white|1,000","2026-12-03T18:05:46Z","2026-12-03T18:05:50Z"],
 [122,"rl:animus gp|crimson|700","2026-11-08T22:45:24Z","2026-11-08T22:45:27Z"],
 [122,"rl:animus gp|lime|700","2026-11-26T00:15:01Z","2026-11-26T00:15:03Z"],
 [122,"rl:animus gp|pink|700","2026-11-01T20:20:11Z","2026-11-01T20:20:13Z"],
